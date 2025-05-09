@@ -11,7 +11,17 @@ Como dentista quiero quiero eliminar un paciente de mi lista de paciente para sa
 
 ### Agregar paciente
 Como dentista quiero agregar a un paciente a mi lista de paciente para saber cuales son mis pacientes actuales
-
+* El dentista clickea sobre la opción de agregar paciente.
+* El sistema le muestra una ventana con 2 solapas (una para agregar un paciente ya registrado y otro para registrar a un nuevo paciente).
+     * El dentista clickea sobre la opción de registrar al nuevo paciente.
+          * El sistema le muestra una serie de campos para rellenar con la informacion del paciente.
+          * El dentista rellenar los campos con la informacion del paciente.
+          * El dentista clickea sobre la opción de confirmar.
+     * El dentista clickea sobre la opción de agregar a un paciente ya registrado.
+          * El sistema le muestra un campos para rellenar con la informacion del paciente.
+          * El dentista rellena el campo con la informacion del paciente.
+          * El dentista clickea sobre la opción de confirmar.
+* El dentista visualiza al paciente en su tabla de pacientes.
 
 
 ## Modificado 
