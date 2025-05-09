@@ -9,3 +9,5 @@
 
 # Diagrama Entidad Relacion
 ![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/MER.png)
+
+# Diagrama de Arquitectura
