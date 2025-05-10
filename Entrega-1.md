@@ -1,5 +1,5 @@
 # Casos de uso
-![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/Casos%20de%20uso.png)
+
 
 ## Nuevos
 ### Eliminar paciente
@@ -36,7 +36,6 @@ Como dentista quiero modificar los dientes de un paciente para tener un registro
 
 
 # Diagrama Entidad Relacion
-![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/MER.png)
+
 
 # Diagrama de Arquitectura
-![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/DiagramaDeArquitectura.png)
