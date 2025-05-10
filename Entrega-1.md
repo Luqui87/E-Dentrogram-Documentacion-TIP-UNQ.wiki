@@ -1,27 +1,26 @@
 # Casos de uso
-
+![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/Casos_de_uso/Casos_de_uso_entrega_1.png)
 
 ## Nuevos
-### Eliminar paciente
-Como dentista quiero quiero eliminar un paciente de mi lista de paciente para saber cuales son mis pacientes actuales
-* El dentista clickea sobre la opción de eliminar visualizada en la tabla de pacientes.
-* El sistema le muestra una ventana para confirmar su decisión para eliminar al paciente.
-* El dentista clickea sobre la opción de confirmar.
-* El dentista deja de visualiza al paciente en su tabla de pacientes.
+### Administrar paciente
+Como dentista quiero quiero Administrar a mis pacientes para saber cuales son mis pacientes actuales
 
-### Agregar paciente
-Como dentista quiero agregar a un paciente a mi lista de paciente para saber cuales son mis pacientes actuales
-* El dentista clickea sobre la opción de agregar paciente.
-* El sistema le muestra una ventana con 2 solapas (una para agregar un paciente ya registrado y otro para registrar a un nuevo paciente).
-     * El dentista clickea sobre la opción de registrar al nuevo paciente.
-          * El sistema le muestra una serie de campos para rellenar con la informacion del paciente.
-          * El dentista rellenar los campos con la informacion del paciente.
-          * El dentista clickea sobre la opción de confirmar.
-     * El dentista clickea sobre la opción de agregar a un paciente ya registrado.
-          * El sistema le muestra un campos para rellenar con la informacion del paciente.
-          * El dentista rellena el campo con la informacion del paciente.
-          * El dentista clickea sobre la opción de confirmar.
-* El dentista visualiza al paciente en su tabla de pacientes.
+* El dentista selecciona sobre el paciente a eliminar.
+     * El sistema pide confirmación para eliminar al paciente.
+     * El dentista confirmar.
+     * El paciente es eliminado de la tabla de pacientes del dentista.
+
+* El dentista selecciona sobre la opción de agregar paciente.
+     * El sistema le muestra 2 opciones, una una para agregar un paciente ya registrado y otro para registrar a un nuevo paciente.
+          * El dentista selecciona sobre la opción de registrar al nuevo paciente.
+               * El sistema le muestra una serie de campos para rellenar con la informacion del paciente.
+               * El dentista rellenar los campos con la informacion del paciente.
+               * El dentista confirmar los datos ingresados.
+          * El dentista selecciona sobre la opción de agregar a un paciente ya registrado.
+               * El sistema le muestra un campos para rellenar con la informacion del paciente.
+               * El dentista rellena el campo con la informacion del paciente.
+               * El dentista confirma el dato ingresado.
+     * El paciente es agregado a la tabla de pacientes del dentista.
 
 
 ## Modificado 
