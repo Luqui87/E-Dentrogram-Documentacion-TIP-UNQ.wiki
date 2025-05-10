@@ -3,7 +3,7 @@
 
 ## Nuevos
 ### Administrar paciente
-Como dentista quiero quiero Administrar a mis pacientes para saber cuales son mis pacientes actuales
+Como dentista quiero quiero Administrar a mis pacientes para saber cuáles son mis pacientes actuales
 
 * El dentista selecciona sobre el paciente a eliminar.
      * El sistema pide confirmación para eliminar al paciente.
@@ -24,7 +24,7 @@ Como dentista quiero quiero Administrar a mis pacientes para saber cuales son mi
 
 
 ## Modificado 
-### Modificar diente
+### Visualizar odontograma 
 Como dentista quiero modificar los dientes de un paciente para tener un registro del tratamiento que se ha realizado en un paciente
 * El dentista selecciona sobre el paciente que quiere tratar en la tabla de pacientes.
 * El sistema lo redirige al odontograma del paciente
