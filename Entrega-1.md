@@ -7,7 +7,7 @@ Como dentista quiero quiero Administrar a mis pacientes para saber cuales son mi
 
 * El dentista selecciona sobre el paciente a eliminar.
      * El sistema pide confirmación para eliminar al paciente.
-     * El dentista confirmar.
+     * El dentista confirmar la eliminación.
      * El paciente es eliminado de la tabla de pacientes del dentista.
 
 * El dentista selecciona sobre la opción de agregar paciente.
@@ -26,15 +26,15 @@ Como dentista quiero quiero Administrar a mis pacientes para saber cuales son mi
 ## Modificado 
 ### Modificar diente
 Como dentista quiero modificar los dientes de un paciente para tener un registro del tratamiento que se ha realizado en un paciente
-* El dentista clickea sobre el paciente que quiere tratar en la tabla de pacientes.
+* El dentista selecciona sobre el paciente que quiere tratar en la tabla de pacientes.
 * El sistema lo redirige al odontograma del paciente
-* El dentista clickea sobre el diente a modificar/marcar.
+* El dentista selecciona sobre el diente a modificar/marcar.
 * [Modificado] El sistema  le muestra una ventana para elegir los cambios a realizar y a la parte del diente.
-* El dentista clickea sobre la/s modificacion/es a realizar.
-* El dentista clickea sobre la opción de confirmar.
+* El dentista selecciona sobre la/s modificacion/es a realizar.
+* El dentista confirma los cambios.
 
 
-# Diagrama Entidad Relacion
-
+# Diagrama Entidad Relación
+![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/Diagramas_%20Entidad_Relacion/MER_Entrega_1.png)
 
 # Diagrama de Arquitectura
