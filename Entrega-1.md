@@ -38,4 +38,3 @@ Como dentista quiero modificar los dientes de un paciente para tener un registro
 ![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/Diagramas_%20Entidad_Relacion/MER_Entrega_1.png)
 
 # Diagrama de Arquitectura
-![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/DiagramaDeArquitectura.png)
