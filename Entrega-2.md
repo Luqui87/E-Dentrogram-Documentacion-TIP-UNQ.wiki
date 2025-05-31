@@ -23,4 +23,4 @@ Como dentista quiero poder ver el historial de un paciente para poder ver la evo
 ![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/Diagramas_%20Entidad_Relacion/MER_Entrega_2.png)
 
 # Diagrama de Arquitectura
-![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/Diagramas_De_Arquitectura/DiagramaDeArquitecturaEntrega1.png)
+![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/Diagramas_De_Arquitectura/DiagramaDeArquitecturaEntrega2.png)
