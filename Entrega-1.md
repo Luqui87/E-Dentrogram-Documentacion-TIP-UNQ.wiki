@@ -3,7 +3,7 @@
 
 ## Nuevos
 ### Administrar paciente
-Como dentista quiero quiero Administrar a mis pacientes para saber cuáles son mis pacientes actuales
+Como dentista quiero Administrar a mis pacientes para saber cuáles son mis pacientes actuales
 
 * El dentista selecciona sobre el paciente a eliminar.
      * El sistema pide confirmación para eliminar al paciente.
