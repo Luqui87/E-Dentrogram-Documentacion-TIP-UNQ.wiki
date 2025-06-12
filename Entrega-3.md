@@ -5,6 +5,10 @@
 ### Administrar turnos
 Como dentista quiero Administrar los turnos con mis pacientes para tener una mejor administración del tiempo
 
+* [Modificado] El dentista selecciona la opción de obtenener qr whatsapp
+  * Si el sistema no esta siendo usado se mostrara un qr
+    * El dentista escanea el qr
+  * Si el sistema esta siendo avisara que esta ocupado
 * El dentista selecciona la opción de agendar cita.
 * El sistema pide información de la cita y del paciente.
 * El dentista completa los campos requeridos con la información pedida.
@@ -18,5 +22,7 @@ Como dentista quiero poder ver el historial de un paciente para poder ver la evo
 * El sistema lo redirige al odontograma del paciente
 * El dentista selecciona la pestaña del historial.
 * El sistema le muestra los cambios en el odontograma producidos hasta el momento.
+* [Modificado] El dentista selecciona 2 cambios y seleciona comparar
+* [Modificado] El sistema muestra la comparación de los dos cambios 
 
 
