@@ -1,8 +1,13 @@
 # Casos de uso
 ![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/Casos_de_uso/Casos_de_uso_entrega_4.png)
 ## Nuevos
-### Visualizar bitacora del paciente
-Como dentista quiero Visualizar bitacora del paciente para seguir el tratamiento del paciente
+### Visualizar bitácora del paciente
+Como dentista quiero Visualizar bitácora del paciente para seguir el tratamiento del paciente
+
+    El dentista selecciona el paciente que quiere tratar.
+    El sistema lo redirige al odontograma del paciente
+    El dentista selecciona la bitácora.
+    El sistema le muestra las distintas entradas de la bitácora del paciente.
 
 ## Modificados
 ### Administrar turnos
