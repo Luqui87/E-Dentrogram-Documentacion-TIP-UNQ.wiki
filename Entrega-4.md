@@ -1,5 +1,8 @@
 # Casos de uso
 ![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/Casos_de_uso/Casos_de_uso_entrega_4.png)
+## Nuevos
+### Visualizar bitacora del paciente
+Como dentista quiero Administrar a mis pacientes para saber cuáles son mis pacientes actuales
 
 ## Modificados
 ### Administrar turnos
