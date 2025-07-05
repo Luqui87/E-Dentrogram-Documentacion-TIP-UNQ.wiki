@@ -8,6 +8,10 @@ Como dentista quiero Visualizar bitácora del paciente para seguir el tratamient
 * El sistema lo redirige al odontograma del paciente
 * El dentista selecciona la bitácora.
 * El sistema le muestra las distintas entradas de la bitácora del paciente.
+  * El dentista selecciona agregar entrada la bitácora.
+  * El dentista ingresa el informe y selecciona los tags para la entrada.
+  * El dentista confirma la entrada de la bitacora.
+  * El sistema le muestra las entradas de la bitácora.
 
 ## Modificados
 ### Administrar turnos
