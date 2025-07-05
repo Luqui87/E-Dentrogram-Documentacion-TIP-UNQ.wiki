@@ -26,7 +26,7 @@ Como dentista quiero Administrar los turnos con mis pacientes para tener una mej
 
 
 # Diagrama Entidad Relación
-![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/Diagramas_%20Entidad_Relacion/MER_4.drawio.png)
+![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/Diagramas_%20Entidad_Relacion/MER_Entrega_4.png)
 
 # Diagrama de Arquitectura
 ![](https://github.com/Luqui87/E-Dentrogram-Documentacion-TIP-UNQ/blob/main/Diagramas_De_Arquitectura/DiagramaDeArquitecturaEntrega2.png)
