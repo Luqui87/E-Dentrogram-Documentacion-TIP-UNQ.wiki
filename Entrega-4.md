@@ -8,13 +8,14 @@ Como dentista quiero Administrar a mis pacientes para saber cuáles son mis paci
 ### Administrar turnos
 Como dentista quiero Administrar los turnos con mis pacientes para tener una mejor administración del tiempo
 
-* [Modificado] El dentista selecciona la opción de obtenener qr whatsapp
+* El dentista selecciona la opción de obtenener qr whatsapp
   * Si el sistema no esta siendo usado se mostrara un qr
     * El dentista escanea el qr
   * Si el sistema esta siendo avisara que esta ocupado
 * El dentista selecciona la opción de agendar cita.
 * El sistema pide información de la cita y del paciente.
 * El dentista completa los campos requeridos con la información pedida.
+* [Modificado] El dentista sube los documentos a elección.
 * El dentista confirma los datos ingresados.
 * El sistema muestra la cita agendada
 
