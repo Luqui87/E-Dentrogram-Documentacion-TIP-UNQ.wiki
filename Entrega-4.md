@@ -4,10 +4,10 @@
 ### Visualizar bitácora del paciente
 Como dentista quiero Visualizar bitácora del paciente para seguir el tratamiento del paciente
 
-    El dentista selecciona el paciente que quiere tratar.
-    El sistema lo redirige al odontograma del paciente
-    El dentista selecciona la bitácora.
-    El sistema le muestra las distintas entradas de la bitácora del paciente.
+* El dentista selecciona el paciente que quiere tratar.
+* El sistema lo redirige al odontograma del paciente
+* El dentista selecciona la bitácora.
+* El sistema le muestra las distintas entradas de la bitácora del paciente.
 
 ## Modificados
 ### Administrar turnos
